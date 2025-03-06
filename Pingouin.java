@@ -14,9 +14,8 @@ String getCouleur() {
 return couleur;
 }
 
-String getSexe() {
-return sexe;
-}
+String getSexe() 
+
 
 
 
