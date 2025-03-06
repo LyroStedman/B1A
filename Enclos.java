@@ -15,6 +15,8 @@ class Enclos {
 		}
 		return males;
 	}
-
+	int countPingouins() {
+		return pingouins.size();
+	}
 
 }
