@@ -1,13 +1,13 @@
 class Enclos {
-	List<Pingouins> pingouins = new ArrayList();
-	Enclos(List<Pingouins> pingouins) {
+	List<Pingouin> Pingouins = new ArrayList();
+	Enclos(List<Pingouin> Pingouin) {
 		this.pingouins.addAll(pingouins);
 	}
 	void addPingouin(Pingouin pingouin) {
 		pingouins.add(pingouin);
 	}
-	List<Pingouins> getMale() {
-		List<Pingouins> males = new ArrayList();
+	List<Pingouin> getMale() {
+		List<Pingouin> males = new ArrayList();
 		for(Pingouin pingouin : pingouins) {
 			if (pingouin.getSexe == Sexe.MALE) {
 				males.add(pingouin);
@@ -18,5 +18,4 @@ class Enclos {
 	int countPingouins() {
 		return pingouins.size();
 	}
-
 }
