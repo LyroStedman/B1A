@@ -17,4 +17,8 @@ class Pingouin {
 	Sexe getSexe() {
 		return sexe;
 	}
+
+	boolean isMale() {
+		return sexe == Sexe.MALE;
+	}
 }
